@@ -57,13 +57,13 @@
   },
   "dependencies": {
     "@internationalized/date": "^3.12.4",
-    "@lucide/svelte": "^1.81.0",
-    "@tanstack/table-core": "^8.21.3",
+    "@lucide/svelte": "^1.87.0",
+    "@tanstack/table-core": "^9.3.1",
     "bits-ui": "^2.22.0",
     "clsx": "^2.1.1",
     "mode-watcher": "^1.1.0",
-    "tailwind-merge": "^3.7.1",
-    "tailwind-variants": "^4.0.2"
+    "tailwind-merge": "^3.7.3",
+    "tailwind-variants": "^4.1.0"
   },
   "devDependencies": {
     "@sveltejs/package": "^3.0.3",
